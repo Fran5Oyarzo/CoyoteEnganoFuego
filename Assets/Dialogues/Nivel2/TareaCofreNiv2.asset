@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dd107ef289867d40a91412829b5d3f4, type: 3}
+  m_Name: TareaCofreNiv2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoAsset
+  nodoInicialId: inicio
+  nodos:
+  - id: inicio
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Es un cofre.
+    siguienteNodoId: fin
+    siguientesCondicionales:
+    - requiereFlag: entarea2
+      requiereFlags: []
+      bloqueaSiFlag: fintarea2
+      bloqueaSiFlags: []
+      siguienteNodoId: buscar
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: buscar
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Rebuscas en su interior... y encuentras una foto.
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones:
+    - id: tomar
+      texto: Tomar
+      siguienteNodoId: tomarfin
+      requiereFlag: 
+      marcaFlagAlElegir: fintarea2
+      desactivaFlagAlElegir: 
+      sfxAlElegir: {fileID: 0}
+      capasActivarAlElegir: []
+      capasDesactivarAlElegir: 
+      rutinaAlElegir: 
+      unaSolaVez: 0
+    tutorialId: fotobuho
+    rutinaAlEntrar: 
+  - id: tomarfin
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Te llevas la foto del cofre.
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: fin
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "No es necesario que rebusques en \xE9l por ahora."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  sfxAlIniciar: {fileID: 0}
+  capasActivarAlIniciar: []
+  capasDesactivarAlIniciar: 

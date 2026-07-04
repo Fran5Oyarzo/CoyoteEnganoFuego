@@ -1,0 +1,862 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dd107ef289867d40a91412829b5d3f4, type: 3}
+  m_Name: Celda3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoAsset
+  nodoInicialId: inicio
+  nodos:
+  - id: inicio
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Te acercas a la reja.
+    siguienteNodoId: fin
+    siguientesCondicionales:
+    - requiereFlag: 
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags:
+      - PrimeraAyuda
+      - PrimeraEnganio
+      - CeldaHablado
+      siguienteNodoId: extranio
+    - requiereFlag: Nivel2CeldaBueno
+      requiereFlags: []
+      bloqueaSiFlag: Nivel3Protector
+      bloqueaSiFlags: []
+      siguienteNodoId: tercerabuena
+    - requiereFlag: Nivel2CeldaMalo
+      requiereFlags: []
+      bloqueaSiFlag: Nivel3Tramposo
+      bloqueaSiFlags: []
+      siguienteNodoId: terceramala
+    - requiereFlag: Nivel2CeldaInconsistente
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags:
+      - Nivel3Avaricia
+      - Nivel3Humanidad
+      siguienteNodoId: tercerainconcluso
+    - requiereFlag: CeldaIgnorado
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: finignorado
+    - requiereFlag: Nivel3Protector
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: finbueno
+    - requiereFlag: Nivel3Tramposo
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: fin
+    - requiereFlag: Nivel3Avaricia
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: finavaricia
+    - requiereFlag: Nivel3Humanidad
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: finhumanidad
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Has llegado bastante lejos. Es entretenido verte avanzar.
+    siguienteNodoId: tercerabuena2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Nivel3CeldaBueno
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 1
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena2
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: -6936819822458510630, guid: 565a47530b4297248b17f0fc5f319a88, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFSe terminar\xE1 esto en alg\xFAn momento?"
+    siguienteNodoId: tercerabuena3
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 3
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena3
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFQui\xE9n sabe?"
+    siguienteNodoId: tercerabuena4
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena4
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: -6936819822458510630, guid: 565a47530b4297248b17f0fc5f319a88, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "T\xFA deber\xEDas saberlo. Est\xE1s en todas las salas en las que he
+      estado hasta ahora."
+    siguienteNodoId: tercerabuena5
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena5
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xA1Muy cierto! Sin embargo... temo que hasta aqu\xED llego yo."
+    siguienteNodoId: tercerabuena6
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena6
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFA qu\xE9 te refieres?"
+    siguienteNodoId: tercerabuena7
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena7
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Creo... que el fin se acerca. Esta deber\xEDa ser tu \xFAltima prueba."
+    siguienteNodoId: tercerabuena8
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena8
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: -6936819822458510630, guid: 565a47530b4297248b17f0fc5f319a88, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFTe volver\xE9 a ver?"
+    siguienteNodoId: tercerabuena9
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerabuena9
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Nada es imposible, Coyote.
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Nivel3Protector
+    sfxAlEntrar: {fileID: 8300000, guid: ff4b4ee754ba3fe4cb0eaeeb4c410c8a, type: 3}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 01000000
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 3951389308161449054, guid: 498064cfa2999c449812fad52e17f763, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Oye, \xBFme vas a ser \xFAtil o no?"
+    siguienteNodoId: terceramala2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 4
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFEsperas que lo sea, despu\xE9s de todo lo que has hecho por m\xED? "
+    siguienteNodoId: terceramala3
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 1
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala3
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 3951389308161449054, guid: 498064cfa2999c449812fad52e17f763, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xA1Es verdad! He hecho un mont\xF3n de cosas por ti. Tales como...
+      y tambi\xE9n..."
+    siguienteNodoId: terceramala4
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala4
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "P\xFAdrete."
+    siguienteNodoId: terceramala5
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala5
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "No, T\xDA p\xFAdrete. S\xE9 que est\xE1s escondiendo algo."
+    siguienteNodoId: terceramala6
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala6
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "El fuego y las estrellas est\xE1n en alg\xFAn lado. Y no voy a dejar
+      que un est\xFApido in\xFAtil como t\xFA se meta en mi camino."
+    siguienteNodoId: terceramala7
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala7
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Si es que entiendes a lo que me refiero.
+    siguienteNodoId: terceramala8
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 8300000, guid: e1d2128d9ab0172419501ecf6970d9f4, type: 3}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala8
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "... ser\xEDas capaz."
+    siguienteNodoId: terceramala9
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 8300000, guid: e1d2128d9ab0172419501ecf6970d9f4, type: 3}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala9
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Est\xE1 bien. Recuerda lo siguiente, porque es la \xFAnica vez que
+      lo dir\xE9:"
+    siguienteNodoId: terceramala10
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala10
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "A la derecha, en la \xFAltima plataforma antes de llegar al guardia,
+      p\xE9gate lo m\xE1s que puedas y contin\xFAa dirigi\xE9ndote a la derecha por
+      la ca\xEDda. Deber\xEDas encontrar algo... \xFAtil. "
+    siguienteNodoId: terceramala11
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceramala11
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 3951389308161449054, guid: 498064cfa2999c449812fad52e17f763, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "No costaba nada ser amable. \xBFViste? Ahora qu\xEDtate."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Nivel3Tramposo
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 01000000
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerainconcluso
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Coyote. Dime una cosa.
+    siguienteNodoId: tercerainconcluso2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 1
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerainconcluso2
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFS\xED?"
+    siguienteNodoId: tercerainconcluso3
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerainconcluso3
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFPor qu\xE9 haces todo esto? \xBFQu\xE9 te motiva realmente?"
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones:
+    - id: avaricia
+      texto: La avaricia
+      siguienteNodoId: tercerainconclusoavaricia
+      requiereFlag: 
+      marcaFlagAlElegir: Nivel3Avaricia
+      desactivaFlagAlElegir: 
+      sfxAlElegir: {fileID: 8300000, guid: e1d2128d9ab0172419501ecf6970d9f4, type: 3}
+      capasActivarAlElegir:
+      - indiceCapa: 4
+        clip: {fileID: 0}
+        volumen: 1
+        reiniciarAlActivar: 0
+      capasDesactivarAlElegir: 
+      rutinaAlElegir: 
+      unaSolaVez: 0
+    - id: humanidad
+      texto: La humanidad
+      siguienteNodoId: tercerainconclusohumanidad
+      requiereFlag: 
+      marcaFlagAlElegir: Nivel3Humanidad
+      desactivaFlagAlElegir: 
+      sfxAlElegir: {fileID: 8300000, guid: ff4b4ee754ba3fe4cb0eaeeb4c410c8a, type: 3}
+      capasActivarAlElegir:
+      - indiceCapa: 3
+        clip: {fileID: 0}
+        volumen: 1
+        reiniciarAlActivar: 0
+      capasDesactivarAlElegir: 
+      rutinaAlElegir: 
+      unaSolaVez: 0
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerainconclusoavaricia
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 3951389308161449054, guid: 498064cfa2999c449812fad52e17f763, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "La avaricia, supongo. Est\xE1 en mi sangre querer las cosas que no
+      pude conseguir."
+    siguienteNodoId: tercerainconclusoavaricia2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerainconclusoavaricia2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: ... entiendo.
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Nivel3Avaricia
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 010000000300000004000000
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerainconclusohumanidad
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: -6936819822458510630, guid: 565a47530b4297248b17f0fc5f319a88, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Pienso en la humanidad. Lo oscuro que est\xE1 ah\xED afuera. Quiero
+      ayudar."
+    siguienteNodoId: tercerainconclusohumanidad2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: tercerainconclusohumanidad2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Hmm...
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Nivel3Humanidad
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 010000000300000004000000
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: fin
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: ...
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: finbueno
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: ... buena suerte.
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: finavaricia
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "... \xBFvale la pena hacer todo esto para tu ganancia personal?"
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: finhumanidad
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "... \xBFes verdaderamente la humanidad lo que te mueve?"
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: finignorado
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: ...
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: extranio
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Pero no escuchas nada ni a nadie.
+    siguienteNodoId: extranio2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: extranio2
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFNo se supon\xEDa que ten\xEDas que hablar con \xE9l antes?"
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: CeldaSuperIgnorado
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  sfxAlIniciar: {fileID: 0}
+  capasActivarAlIniciar: []
+  capasDesactivarAlIniciar: 

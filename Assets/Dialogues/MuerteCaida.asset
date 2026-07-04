@@ -1,0 +1,166 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dd107ef289867d40a91412829b5d3f4, type: 3}
+  m_Name: MuerteCaida
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoAsset
+  nodoInicialId: inicio
+  nodos:
+  - id: inicio
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFEst\xE1s bien? Ca\xEDste por varios minutos."
+    siguienteNodoId: primeracaida
+    siguientesCondicionales:
+    - requiereFlag: Cae1
+      requiereFlags: []
+      bloqueaSiFlag: Cae2
+      bloqueaSiFlags: []
+      siguienteNodoId: segundacaida
+    - requiereFlag: Cae2
+      requiereFlags: []
+      bloqueaSiFlag: Cae3
+      bloqueaSiFlags: []
+      siguienteNodoId: terceracaida
+    - requiereFlag: Cae3
+      requiereFlags: []
+      bloqueaSiFlag: Cae4
+      bloqueaSiFlags: []
+      siguienteNodoId: cuartacaida
+    requiereFlag: CeldaHablado
+    bloqueaSiFlag: 
+    bloqueaSiFlags:
+    - CeldaIgnorado
+    - CeldaSuperIgnorado
+    - Cae4
+    - Nivel3Tramposo
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  - id: primeracaida
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Afortunadamente, algo te salv\xF3 antes de que cayeras. Lo vi pasar.
+      Ten m\xE1s cuidado la pr\xF3xima."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Cae1
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  - id: segundacaida
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Supongo que es una buena estrategia para volver hasta aqu\xED sin perder
+      tiempo. O si quieres empezar de nuevo, solo porque s\xED."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Cae2
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  - id: terceracaida
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Supongo que tenemos que agradecerle a quien sea que te est\xE9 salvando."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Cae3
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  - id: cuartacaida
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "... dejar\xE9 de preguntar. T\xFA conc\xE9ntrate en lo que sea que
+      intentas hacer."
+    siguienteNodoId: 
+    siguientesCondicionales:
+    - requiereFlag: Pisa4
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: cuartapared
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Cae4
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  - id: cuartapared
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "... este plataformero es bastante maldito con sus trampas, \xBFno crees?"
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 8300000, guid: e1d2128d9ab0172419501ecf6970d9f4, type: 3}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  sfxAlIniciar: {fileID: 0}
+  capasActivarAlIniciar: []
+  capasDesactivarAlIniciar: 

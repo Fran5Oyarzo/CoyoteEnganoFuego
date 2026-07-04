@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dd107ef289867d40a91412829b5d3f4, type: 3}
+  m_Name: TareaTaraxacum
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoAsset
+  nodoInicialId: inicio
+  nodos:
+  - id: inicio
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Este macetero alberga hojas y una \xFAnica flor amarilla."
+    siguienteNodoId: 
+    siguientesCondicionales:
+    - requiereFlag: Nivel1Protector
+      requiereFlags: []
+      bloqueaSiFlag: fintarea
+      bloqueaSiFlags: []
+      siguienteNodoId: sacarplanta
+    - requiereFlag: Nivel1Tramposo
+      requiereFlags: []
+      bloqueaSiFlag: fintarea
+      bloqueaSiFlags: []
+      siguienteNodoId: dejarplanta
+    - requiereFlag: fintarea
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: comentario
+    requiereFlag: 
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  - id: sacarplanta
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Esta es la planta que necesitas. La tomas.
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    marcaFlagAlEntrar: fintarea
+    sfxAlEntrar: {fileID: 8300000, guid: ff4b4ee754ba3fe4cb0eaeeb4c410c8a, type: 3}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  - id: dejarplanta
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Qu\xE9 planta m\xE1s fea. La dejas donde est\xE1."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  - id: comentario
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Ya tienes lo que necesitas. Ser\xE1 mejor volver con el b\xFAho."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+  sfxAlIniciar: {fileID: 0}
+  capasActivarAlIniciar: []
+  capasDesactivarAlIniciar: 

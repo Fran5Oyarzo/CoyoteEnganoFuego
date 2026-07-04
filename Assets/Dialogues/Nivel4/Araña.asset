@@ -1,0 +1,670 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dd107ef289867d40a91412829b5d3f4, type: 3}
+  m_Name: "Ara\xF1a"
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoAsset
+  nodoInicialId: inicio
+  nodos:
+  - id: inicio
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: ...
+    siguienteNodoId: seguimiento
+    siguientesCondicionales:
+    - requiereFlag: Nivel3Protector
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: inicioprotector
+    - requiereFlag: Nivel3Tramposo
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: iniciotramposo
+    - requiereFlag: Nivel3Avaricia
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: inicioavaricia
+    - requiereFlag: Nivel3Humanidad
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: iniciohumanidad
+    - requiereFlag: CeldaIgnorado
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: inicioignorado
+    - requiereFlag: Nivel2CeldaMalo
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: iniciomalo
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 06000000
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: seguimiento
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFQu\xE9 es lo que quieres?"
+    siguienteNodoId: seguimiento2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: seguimiento2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Solo decirte una cosa.
+    siguienteNodoId: digno
+    siguientesCondicionales:
+    - requiereFlag: Nivel3Tramposo
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: indigno
+    - requiereFlag: Nivel3Avaricia
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: indigno
+    - requiereFlag: Nivel2CeldaMalo
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: indigno
+    - requiereFlag: CeldaIgnorado
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: indigno
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 01000000020000000300000004000000050000000600000007000000
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: inicioprotector
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Hola. \xBFQui\xE9n eres?"
+    siguienteNodoId: inicioprotector2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 7
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: inicioprotector2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Soy la Ara\xF1a. Vigilo la prisi\xF3n espiritual. Has llegado lejos,
+      Coyote."
+    siguienteNodoId: seguimiento
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 5
+      clip: {fileID: 0}
+      volumen: 0
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: iniciotramposo
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Sal de mi camino.
+    siguienteNodoId: iniciotramposo2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 4
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: iniciotramposo2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Me temo que a\xFAn no es el momento para hacer eso."
+    siguienteNodoId: seguimiento
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 2
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    - indiceCapa: 1
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: inicioavaricia
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xBFD\xF3nde est\xE1 lo que busco?"
+    siguienteNodoId: inicioavaricia2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 4
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: inicioavaricia2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Mucho m\xE1s lejos de lo que crees, Coyote travieso."
+    siguienteNodoId: seguimiento
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 1
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: iniciohumanidad
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "T\xFA... eres quien cuida el fuego y las estrellas, \xBFno?"
+    siguienteNodoId: iniciohumanidad2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 6
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: iniciohumanidad2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Astuto y listo como siempre, Coyote.
+    siguienteNodoId: seguimiento
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 5
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: inicioignorado
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Dime d\xF3nde encontrar lo que busco."
+    siguienteNodoId: inicioignorado2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 3
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: inicioignorado2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: ...
+    siguienteNodoId: inicioignorado3
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: inicioignorado3
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "\xA1Responde!"
+    siguienteNodoId: inicioignorado4
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 4
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: inicioignorado4
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "... \xBFignoras a los dem\xE1s, y pretendes que los dem\xE1s te presten
+      atenci\xF3n?"
+    siguienteNodoId: seguimiento
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 1
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: iniciomalo
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Hazte paso. Tengo lugares en los que estar.
+    siguienteNodoId: iniciomalo2
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 3
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    - indiceCapa: 4
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: iniciomalo2
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Hm. Y sin embargo, ya est\xE1s exactamente donde deber\xEDas estar."
+    siguienteNodoId: seguimiento
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 2
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    - indiceCapa: 1
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: digno
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Considerando todo, creo que har\xE1s m\xE1s bien que mal estando fuera
+      de este lugar. Puedes salir. Tienes lo que necesitas a tu derecha."
+    siguienteNodoId: fin
+    siguientesCondicionales:
+    - requiereFlag: Nivel3Protector
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: dignocomentario
+    - requiereFlag: TieneFuego
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: dignofuego
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: TieneEstrellas
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 5
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    - indiceCapa: 6
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: darestrellas
+  - id: dignocomentario
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Y... gracias por cuidar de los guardias. Y de m\xED."
+    siguienteNodoId: fin
+    siguientesCondicionales:
+    - requiereFlag: TieneFuego
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: dignofuego
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 7
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: dignofuego
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Te mereces el fuego que portas.
+    siguienteNodoId: fin
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 2
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    - indiceCapa: 1
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 00000000
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: indigno
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "No dejar\xE9 que te lleves las estrellas. Podr\xE1s salir, pero lo
+      que hagas de aqu\xED en adelante depende de ti. Te dar\xE9 una \xFAltima oportunidad.
+      Apl\xE1stala, y sin darte cuenta estar\xE1s de vuelta aqu\xED... para siempre."
+    siguienteNodoId: fin
+    siguientesCondicionales:
+    - requiereFlag: TieneFuego
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: indignofuego
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 2
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: mostrarpuerta
+  - id: indignofuego
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "El \xFAnico motivo por el que te dejo llevarte el fuego es porque creo
+      que le servir\xE1 a los dem\xE1s ah\xED abajo. No por ti."
+    siguienteNodoId: fin
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar:
+    - indiceCapa: 3
+      clip: {fileID: 0}
+      volumen: 1
+      reiniciarAlActivar: 0
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: fin
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Ve, antes de que cambie de opini\xF3n."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  sfxAlIniciar: {fileID: 0}
+  capasActivarAlIniciar: []
+  capasDesactivarAlIniciar: 

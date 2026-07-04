@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dd107ef289867d40a91412829b5d3f4, type: 3}
+  m_Name: MuerteTrampa
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoAsset
+  nodoInicialId: inicio
+  nodos:
+  - id: inicio
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Menos mal que est\xE1s vivo."
+    siguienteNodoId: primeratrampa
+    siguientesCondicionales:
+    - requiereFlag: Pisa1
+      requiereFlags: []
+      bloqueaSiFlag: Pisa2
+      bloqueaSiFlags: []
+      siguienteNodoId: segundatrampa
+    - requiereFlag: Pisa2
+      requiereFlags: []
+      bloqueaSiFlag: Pisa3
+      bloqueaSiFlags: []
+      siguienteNodoId: terceratrampa
+    - requiereFlag: Pisa3
+      requiereFlags: []
+      bloqueaSiFlag: Pisa4
+      bloqueaSiFlags: []
+      siguienteNodoId: cuartatrampa
+    requiereFlag: CeldaHablado
+    bloqueaSiFlag: Pisa4
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: PrimeraMuerte
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: primeratrampa
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Hay trampas de pinchos por aqu\xED, por si no te diste cuenta."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Pisa1
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: segundatrampa
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Mira el lado positivo. Los pinchos te ayudan a volver r\xE1pido hasta
+      ac\xE1."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Pisa2
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: terceratrampa
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Es sorprendente lo que el guardia de la derecha no alcanza a ver.
+    siguienteNodoId: 
+    siguientesCondicionales:
+    - requiereFlag: fintarea
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: cuartapared
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Pisa3
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: cuartatrampa
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Bueno, t\xFA s\xEDguele tranquilo."
+    siguienteNodoId: 
+    siguientesCondicionales:
+    - requiereFlag: fintarea
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: cuartapared
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: Pisa4
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: cuartapared
+    ladoHablante: 1
+    mostrarHablante: 1
+    hablante: Celda
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 6101171324556653843, guid: 2d23d98cf5bcf894ba7947a5f8a808d0, type: 3}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "... o ver\xEDa, si siguiera en su puesto."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 8300000, guid: e1d2128d9ab0172419501ecf6970d9f4, type: 3}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  sfxAlIniciar: {fileID: 0}
+  capasActivarAlIniciar: []
+  capasDesactivarAlIniciar: 

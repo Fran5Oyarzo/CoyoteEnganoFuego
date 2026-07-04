@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dd107ef289867d40a91412829b5d3f4, type: 3}
+  m_Name: TareaPlanta
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoAsset
+  nodoInicialId: inicio
+  nodos:
+  - id: inicio
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Es un macetero con plantas.
+    siguienteNodoId: comentario
+    siguientesCondicionales:
+    - requiereFlag: contadorplanta1
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags:
+      - contadorplanta2
+      - fintarea
+      siguienteNodoId: contadorplanta2
+    - requiereFlag: contadorplanta2
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags:
+      - contadorplanta3
+      - fintarea
+      siguienteNodoId: contadorplanta3
+    - requiereFlag: contadorplanta3
+      requiereFlags: []
+      bloqueaSiFlag: fintarea
+      bloqueaSiFlags: []
+      siguienteNodoId: sacarplanta
+    - requiereFlag: fintarea
+      requiereFlags: []
+      bloqueaSiFlag: 
+      bloqueaSiFlags: []
+      siguienteNodoId: comentario
+    - requiereFlag: Nivel1Tramposo
+      requiereFlags: []
+      bloqueaSiFlag: Nivel1Protector
+      bloqueaSiFlags: []
+      siguienteNodoId: contadorplanta1
+    - requiereFlag: Nivel1Protector
+      requiereFlags: []
+      bloqueaSiFlag: fintarea
+      bloqueaSiFlags: []
+      siguienteNodoId: plantaincorrecta
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: contadorplanta1
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Pff. Todas se ven iguales. \xBFSer\xE1 que te sirve una de las otras
+      plantas?"
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: entarea
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: contadorplanta1
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: contadorplanta2
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Capaz esta te sirva de todas formas. No est\xE1s seguro."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: contadorplanta2
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: contadorplanta3
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Y ahora te pinchaste con espinas. Se te quedan atascadas en la pata.
+      Qu\xE9 mala... pata."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: contadorplanta3
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: sacarplanta
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Bah. Son todas lo mismo. Te llevas esta.
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: fintarea
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: plantaincorrecta
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "La flor que te pidi\xF3 es una \xFAnica flor amarilla entre varias
+      hojas... esta no es. \xBFD\xF3nde estar\xE1?"
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: comentario
+    ladoHablante: 1
+    mostrarHablante: 0
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: Ya conseguiste lo que necesitas.
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: fintarea
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  sfxAlIniciar: {fileID: 0}
+  capasActivarAlIniciar: []
+  capasDesactivarAlIniciar: 

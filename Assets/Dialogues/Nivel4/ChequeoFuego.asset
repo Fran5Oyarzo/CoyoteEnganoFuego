@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dd107ef289867d40a91412829b5d3f4, type: 3}
+  m_Name: ChequeoFuego
+  m_EditorClassIdentifier: Assembly-CSharp::DialogoAsset
+  nodoInicialId: inicio
+  nodos:
+  - id: inicio
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: No veo nada...
+    siguienteNodoId: sinfuego
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones:
+    - id: Orbe
+      texto: Usar el orbe
+      siguienteNodoId: 
+      requiereFlag: TieneFuego
+      marcaFlagAlElegir: 
+      desactivaFlagAlElegir: 
+      sfxAlElegir: {fileID: 8300000, guid: d733191c1fbdea64c8abf66f28dcc94a, type: 3}
+      capasActivarAlElegir:
+      - indiceCapa: 6
+        clip: {fileID: 0}
+        volumen: 1
+        reiniciarAlActivar: 0
+      capasDesactivarAlElegir: 
+      rutinaAlElegir: encenderfuego
+      unaSolaVez: 0
+    tutorialId: 
+    rutinaAlEntrar: 
+  - id: sinfuego
+    ladoHablante: 0
+    mostrarHablante: 1
+    hablante: 
+    usarParticipanteAsociado: 0
+    retrato: {fileID: 0}
+    nombreAlternativo: 
+    retratoAlternativo: {fileID: 0}
+    mensaje: "Demonios. Solo seguir\xE9."
+    siguienteNodoId: 
+    siguientesCondicionales: []
+    requiereFlag: 
+    bloqueaSiFlag: 
+    bloqueaSiFlags: []
+    marcaFlagAlEntrar: 
+    sfxAlEntrar: {fileID: 0}
+    capasActivarAlEntrar: []
+    capasDesactivarAlEntrar: 
+    opciones: []
+    tutorialId: 
+    rutinaAlEntrar: 
+  sfxAlIniciar: {fileID: 0}
+  capasActivarAlIniciar: []
+  capasDesactivarAlIniciar: 
